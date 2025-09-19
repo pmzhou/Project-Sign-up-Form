@@ -1,0 +1,134 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+
+}
+main {
+    display: flex;
+    min-height: 100vh;
+    font-size: 16px;
+    background-image: url("https://images.unsplash.com/photo-1618811308896-d279d72fdf4d?q=80&w=2072&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    margin-left: 10%;
+    margin-right: 10%;
+    
+}
+
+@font-face {
+    font-family: "Norse Bold";
+    src: url("https://cdn.statically.io/gh/TheOdinProject/theodinproject/efdc2888072f409e687d31dc580595dbe4fe0ff4/app/assets/fonts/Norse-Bold.otf");
+}
+
+#odin-logo {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    font-family: "Norse Bold", Helvetica;
+    height: 20%;
+    margin-top: 20%;
+    
+   
+}
+
+#odin-logo img {
+    max-width: 30%;
+    height: 20vh;
+}
+
+.container {
+    flex: 2;
+    background-color: #F2F3F7;
+    /* display: flex;
+    flex-direction: column; */
+    /* justify-content: flex-start; */
+    padding-top: 60px;
+    padding-bottom: 60px;
+    
+    
+    
+}
+
+.container  div  p {
+    font-size: 24px;
+    font-weight: 400;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+
+form {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    background-color: #f6f6f7;
+    box-shadow: 0px 3px 5px #abaaaa;
+    
+}
+
+form div {
+    
+    /* margin-top: 20px;
+    margin-bottom: 20px; */
+}
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-right: 40px;
+    padding-left: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex: 1 1 45%;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-lables {
+    /* flex: 1; */
+  /* font-weight: bold; */
+}
+
+/* label {
+    
+    flex-direction: row;
+} */
+
+button {
+    background-color: #596D48;
+    border: none;
+    padding: 10px;
+    color: white;
+    margin-top: 20px;
+    margin-left: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input {
+    border-radius: 3px;
+    line-height: 1.5rem;
+}
+
+input:focus:valid {
+    border-color: #83a0d9;
+    outline: none;
+}
+
+input:invalid {
+    border-color: red;
+}
+
+p {
+    margin-left: 20px;
+}
